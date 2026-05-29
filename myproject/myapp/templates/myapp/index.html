@@ -1,0 +1,603 @@
+
+{% extends 'myapp/base.html' %}
+{% load static %}
+{% block content %}
+
+<!-- hero_section.html -->
+<section class="hero d-flex align-items-center text-white text-center">
+  <div class="container">
+    <h1 class="display-3 fw-bold mb-3 animate-text">
+      Welcome to <span class="text-warning">GourmetGrove</span>
+    </h1>
+    <p class="lead fs-4 mb-4 animate-subtext">
+      Discover. Share. Celebrate Culinary Creativity.
+    </p>
+    <div>
+      <a href="" class="btn btn-warning btn-lg me-3">
+        Explore Recipes
+      </a>
+      <a href="" class="btn btn-outline-light btn-lg">
+        Share Your Dish
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("{% static 'images/hero-food.jpg' %}") center center/cover no-repeat;
+  position: relative;
+}
+
+.animate-text {
+  animation: fadeDown 1s ease-in-out;
+}
+
+.animate-subtext {
+  animation: fadeUp 1.2s ease-in-out;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+<!-- services_section.html -->
+<section class="services py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">What GourmetGrove Offers</h2>
+    <p class="mb-5 text-muted">Explore our features crafted for food lovers, chefs, and culinary creators.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-journal-text display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Recipe Sharing</h5>
+            <p class="card-text">Upload and categorize your recipes with step-by-step instructions and ingredients.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-chat-dots display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Community Interaction</h5>
+            <p class="card-text">Like, comment, and follow your favorite cooks and dishes for inspiration.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-search display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Smart Search & Filters</h5>
+            <p class="card-text">Quickly find recipes by ingredients, cuisines, cooking time, and popularity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-share-fill display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Social Media Integration</h5>
+            <p class="card-text">Easily share your creations across Instagram, Facebook, Twitter, and more.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-shield-lock display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Secure & Private</h5>
+            <p class="card-text">Your content and data are protected with robust security and privacy protocols.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-stars display-4 text-warning"></i>
+            </div>
+            <h5 class="card-title">Personalized Dashboard</h5>
+            <p class="card-text">Get AI-driven recommendations, track engagement, and manage your profile.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- how_it_works.html -->
+<section class="py-5 bg-white text-center" id="how-it-works">
+  <div class="container">
+    <h2 class="fw-bold mb-4">How GourmetGrove Works</h2>
+    <p class="text-muted mb-5">Share, discover, and connect with fellow food lovers in just a few simple steps.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="step-box p-4 shadow-sm rounded h-100">
+          <div class="step-icon mb-3 text-primary">
+            <i class="bi bi-person-circle display-4"></i>
+          </div>
+          <h5 class="fw-semibold">1. Sign Up / Log In</h5>
+          <p>Create a free account to start your culinary journey. Secure login ensures your content stays safe.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="step-box p-4 shadow-sm rounded h-100">
+          <div class="step-icon mb-3 text-success">
+            <i class="bi bi-upload display-4"></i>
+          </div>
+          <h5 class="fw-semibold">2. Upload Recipes</h5>
+          <p>Share your delicious creations with images, ingredients, and detailed cooking steps.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="step-box p-4 shadow-sm rounded h-100">
+          <div class="step-icon mb-3 text-warning">
+            <i class="bi bi-heart display-4"></i>
+          </div>
+          <h5 class="fw-semibold">3. Engage & Explore</h5>
+          <p>Discover new recipes, like and comment, follow food bloggers, and enjoy the community.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- testimonials.html -->
+<section class="py-5 bg-light" id="testimonials">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">What Our Users Say</h2>
+    <p class="text-center text-muted mb-5">Here’s how GourmetGrove has helped food lovers across the world.</p>
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card p-4 shadow border-0 text-center">
+                <img src="https://via.placeholder.com/80" class="rounded-circle mx-auto mb-3" alt="User 1">
+                <h5 class="fw-semibold">Anjali Rao</h5>
+                <p class="text-muted">Home Cook</p>
+                <p class="fst-italic">"GourmetGrove helped me showcase my family recipes to the world. The platform is easy to use and very engaging!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card p-4 shadow border-0 text-center">
+                <img src="https://via.placeholder.com/80" class="rounded-circle mx-auto mb-3" alt="User 2">
+                <h5 class="fw-semibold">Chef Marco</h5>
+                <p class="text-muted">Professional Chef</p>
+                <p class="fst-italic">"I love how I can connect with passionate foodies and share gourmet-level dishes. The feedback is incredible!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card p-4 shadow border-0 text-center">
+                <img src="https://via.placeholder.com/80" class="rounded-circle mx-auto mb-3" alt="User 3">
+                <h5 class="fw-semibold">Priya Mehta</h5>
+                <p class="text-muted">Food Blogger</p>
+                <p class="fst-italic">"From discovering new cuisines to sharing content, GourmetGrove has become my favorite online space for food inspiration."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- featured_services.html -->
+<section class="py-5 bg-white" id="featured-services">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Featured Services</h2>
+    <p class="text-center text-muted mb-5">Enhance your cooking journey with our top offerings.</p>
+
+    <div class="row g-4">
+      <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm hover-shadow">
+          <div class="card-body text-center">
+            <img src="https://img.icons8.com/dusk/64/cookbook.png" class="mb-3" alt="Recipe Library">
+            <h5 class="card-title">Recipe Library</h5>
+            <p class="card-text">Access thousands of curated recipes across global cuisines.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm hover-shadow">
+          <div class="card-body text-center">
+            <img src="https://img.icons8.com/dusk/64/kitchen-room.png" class="mb-3" alt="Cooking Tools">
+            <h5 class="card-title">Cooking Tools</h5>
+            <p class="card-text">Discover recommended kitchen tools and gadgets for better cooking.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm hover-shadow">
+          <div class="card-body text-center">
+            <img src="https://img.icons8.com/dusk/64/chef-hat.png" class="mb-3" alt="Chef Consultancy">
+            <h5 class="card-title">Chef Consultancy</h5>
+            <p class="card-text">Book expert chefs for private classes and recipe consulting services.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- portfolio_gallery.html -->
+<section class="py-5 bg-light" id="portfolio">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Recipe Gallery</h2>
+    <p class="text-center text-muted mb-5">A showcase of our community’s finest culinary creations.</p>
+
+    <div class="row g-4">
+      <!-- Gallery Item 1 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?pasta,food" class="card-img-top img-hover" alt="Pasta Delight">
+        </div>
+      </div>
+
+      <!-- Gallery Item 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?dessert,food" class="card-img-top img-hover" alt="Sweet Treats">
+        </div>
+      </div>
+
+      <!-- Gallery Item 3 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?salad,healthy" class="card-img-top img-hover" alt="Fresh Salad">
+        </div>
+      </div>
+
+      <!-- Gallery Item 4 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?burger,food" class="card-img-top img-hover" alt="Burger Bonanza">
+        </div>
+      </div>
+
+      <!-- Gallery Item 5 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?pizza,cheese" class="card-img-top img-hover" alt="Cheesy Pizza">
+        </div>
+      </div>
+
+      <!-- Gallery Item 6 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <img src="https://source.unsplash.com/400x300/?cake,baking" class="card-img-top img-hover" alt="Baked Cake">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- faq_section.html -->
+<section class="py-5 bg-light" id="faq">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Frequently Asked Questions</h2>
+    <p class="text-center text-muted mb-5">Find answers to some of the most common questions about GourmetGrove.</p>
+
+    <div class="accordion" id="faqAccordion">
+      <!-- FAQ 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            What is GourmetGrove?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            GourmetGrove is an interactive online platform for food lovers, home cooks, and professional chefs to share their culinary creations, recipes, and experiences with a vibrant community.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            How do I upload my recipes?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            To upload your recipes, simply create an account, go to your dashboard, and select the "Submit Recipe" option. You can upload images, write descriptions, and categorize your recipes.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            Can I follow other food bloggers?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, you can follow your favorite food bloggers and chefs on GourmetGrove. This allows you to stay updated with their latest posts and recipes.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingFour">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+            Is there a mobile app for GourmetGrove?
+          </button>
+        </h2>
+        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Currently, there is no mobile app for GourmetGrove. However, our website is fully responsive and provides a seamless experience on mobile devices.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingFive">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+            How can I share my recipes on social media?
+          </button>
+        </h2>
+        <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            GourmetGrove makes it easy to share your recipes. After submitting a recipe, simply click the share icon to post it on platforms like Facebook, Instagram, and Twitter.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- blog_news_section.html -->
+<section class="py-5 bg-light" id="blog-news">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Latest Blog Posts & News</h2>
+    <p class="text-center text-muted mb-5">Stay updated with the latest culinary trends, recipes, and news from the GourmetGrove community.</p>
+
+    <div class="row g-4">
+      <!-- Blog Post 1 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?food,cooking" class="card-img-top" alt="Culinary Tips">
+          <div class="card-body">
+            <h5 class="card-title">Top 10 Culinary Tips from the Experts</h5>
+            <p class="card-text">Discover the best culinary tips and tricks from professional chefs that will elevate your cooking game!</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?recipe,ingredients" class="card-img-top" alt="Healthy Cooking">
+          <div class="card-body">
+            <h5 class="card-title">Healthy Cooking for a Balanced Life</h5>
+            <p class="card-text">Learn how to prepare delicious, nutritious meals that are good for your body and soul.</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 3 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?chefs,cooking" class="card-img-top" alt="Behind the Scenes">
+          <div class="card-body">
+            <h5 class="card-title">Behind the Scenes with Gourmet Chefs</h5>
+            <p class="card-text">Take a peek into the kitchen with top chefs and see how they create their signature dishes.</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 4 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?baking,dessert" class="card-img-top" alt="Baking Delights">
+          <div class="card-body">
+            <h5 class="card-title">Baking Delights: Mastering the Art of Desserts</h5>
+            <p class="card-text">Learn the secrets to baking the perfect cake, cookies, and more with these step-by-step guides.</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 5 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?chef,restaurant" class="card-img-top" alt="Gourmet Restaurants">
+          <div class="card-body">
+            <h5 class="card-title">The Best Gourmet Restaurants Around the World</h5>
+            <p class="card-text">Explore the world’s best gourmet restaurants and their culinary masterpieces that push the boundaries of taste.</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 6 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?foodie,cooking" class="card-img-top" alt="Foodie Adventures">
+          <div class="card-body">
+            <h5 class="card-title">Foodie Adventures: Exploring New Cuisines</h5>
+            <p class="card-text">Join us on a foodie adventure to discover new cuisines and expand your culinary horizons!</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- watch_section.html -->
+<section class="py-5 bg-light" id="watch">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Watch & Learn</h2>
+    <p class="text-center text-muted mb-5">Explore our collection of culinary videos and cooking tutorials. Watch and learn from top chefs and food experts!</p>
+
+    <div class="row g-4">
+      <!-- Video 1 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?cooking,chef" class="card-img-top" alt="Cooking Tutorial">
+          <div class="card-body">
+            <h5 class="card-title">Master the Art of Sushi Making</h5>
+            <p class="card-text">Learn the basics of sushi making with this step-by-step guide from a professional sushi chef.</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#videoModal1">Watch Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?baking,dessert" class="card-img-top" alt="Baking Tutorial">
+          <div class="card-body">
+            <h5 class="card-title">Baking the Perfect Chocolate Cake</h5>
+            <p class="card-text">Join our expert baker as they demonstrate how to bake a rich and decadent chocolate cake.</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#videoModal2">Watch Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm">
+          <img src="https://source.unsplash.com/400x300/?grilling,meat" class="card-img-top" alt="Grilling Tutorial">
+          <div class="card-body">
+            <h5 class="card-title">Grilling Perfect Steaks</h5>
+            <p class="card-text">Learn the secrets to grilling perfect steaks with this detailed tutorial from a barbecue expert.</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#videoModal3">Watch Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for Video 1 -->
+  <div class="modal fade" id="videoModal1" tabindex="-1" aria-labelledby="videoModalLabel1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="videoModalLabel1">Master the Art of Sushi Making</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <iframe width="100%" height="400" src="https://www.youtube.com/embed/your-video-id-1" title="Master the Art of Sushi Making" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for Video 2 -->
+  <div class="modal fade" id="videoModal2" tabindex="-1" aria-labelledby="videoModalLabel2" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="videoModalLabel2">Baking the Perfect Chocolate Cake</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <iframe width="100%" height="400" src="https://www.youtube.com/embed/your-video-id-2" title="Baking the Perfect Chocolate Cake" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for Video 3 -->
+  <div class="modal fade" id="videoModal3" tabindex="-1" aria-labelledby="videoModalLabel3" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="videoModalLabel3">Grilling Perfect Steaks</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <iframe width="100%" height="400" src="https://www.youtube.com/embed/your-video-id-3" title="Grilling Perfect Steaks" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+{% endblock content %}

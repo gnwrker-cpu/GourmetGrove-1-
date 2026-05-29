@@ -1,0 +1,17 @@
+<!-- Add Bootstrap CSS in your base template or HTML head if not already included -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container mt-5">
+  <div class="card shadow-lg p-4">
+    <h2 class="text-center mb-4">📝 Add New Blog</h2>
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      <div class="mb-3">
+        {{ form.as_p }}
+      </div>
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary px-5 py-2">Post</button>
+      </div>
+    </form>
+  </div>
+</div>

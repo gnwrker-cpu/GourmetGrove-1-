@@ -1,0 +1,55 @@
+<!-- footer_section.html -->
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    <div class="row">
+      <!-- Logo and About Section -->
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h3 class="text-white">GourmetGrove</h3>
+        <p class="text-muted">Your ultimate destination for premium culinary experiences. Discover recipes, tips, and more!</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h5 class="text-white">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#about" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#services" class="text-white text-decoration-none">Services</a></li>
+          <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media Icons -->
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h5 class="text-white">Follow Us</h5>
+        <div class="d-flex justify-content-start">
+          <!-- Using Font Awesome icons -->
+          <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subscription and Legal Links -->
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <div class="d-flex justify-content-start">
+          <a href="#terms" class="text-muted text-decoration-none me-3">Terms of Service</a>
+          <a href="#privacy" class="text-muted text-decoration-none">Privacy Policy</a>
+        </div>
+      </div>
+
+      <!-- Newsletter Subscription -->
+      <div class="col-md-6">
+        <h5 class="text-white">Subscribe to our Newsletter</h5>
+        <form action="" method="POST" class="d-flex flex-column">
+          {% csrf_token %}
+          <input type="email" name="email" class="form-control mb-2" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</footer>
